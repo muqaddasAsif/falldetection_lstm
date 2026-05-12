@@ -1,0 +1,7 @@
+opencv-python>=4.8
+mediapipe>=0.10
+tensorflow>=2.13
+numpy>=1.24
+Pillow>=10.0
+hypothesis>=6
+pytest>=7

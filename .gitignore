@@ -1,0 +1,8 @@
+videos/
+tests/
+data/
+.pytest_cache/
+.kiro/
+
+# Ignore only __pycache__ inside fall_detection
+fall_detection/__pycache__/
